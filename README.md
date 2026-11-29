@@ -51,9 +51,9 @@ This repository contains Python programs implemented as part of my internship as
 - GitHub Repository
 
 ## Author
-**Divya Kamala**
+**Divya**
 
-Artificial Intelligence and Data Science Student
+Artificial Intelligence and Machine Learning Student
 
 ## Repository Link
 https://github.com/divyakamala008-sys/Python-Internship__
